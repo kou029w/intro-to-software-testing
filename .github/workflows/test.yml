@@ -1,5 +1,8 @@
 name: test
 on: push
+permissions:
+  contents: read
+
 jobs:
   main:
     runs-on: ubuntu-latest
