@@ -11,5 +11,10 @@
     "@marp-team/marp-cli": "4.5.1",
     "markdown-link-check": "3.15.0",
     "prettier": "3.10.3"
+  },
+  "overrides": {
+    "basic-ftp": "^6.2.6",
+    "css-what": "^8.1.0",
+    "parse5": "^8.1.1"
   }
 }
